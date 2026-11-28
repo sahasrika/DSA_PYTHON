@@ -40,3 +40,11 @@ for i in range(0, rows):
     print()
 
 ------------TRANSPOSE OF A MATRIX-------
+nums = [[5,8,9],[10,7,6],[3,1,2]]
+rows = len(nums)
+cols = len(nums[0])
+result  = [[0] * cols for _ in range(cols)]
+for i in range(0,rows):
+  for j in range(0,cols):
+    result[j][i] = nums[i][j]
+print(result)
