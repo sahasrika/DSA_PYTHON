@@ -157,3 +157,22 @@ for i in range(n):
         count = 1
     maximum = max(maximum , count)
 print(maximum)
+-----------------MAJORITY ELEMENT---------------
+nums = [1,2,2,2,2,24,2,45,32]
+
+nums.sort()
+n = len(nums)
+count = 1
+
+if n == 1:
+    print(nums[0])
+
+for i in range(n-1):
+    if nums[i] == nums[i+1]:
+        count += 1
+    else:
+        count = 1
+
+    if count > n//2:
+        print(nums[i])
+        break
