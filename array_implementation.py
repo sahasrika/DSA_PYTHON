@@ -188,3 +188,17 @@ for i in range(0,n):
     multiplication = multiplication * nums[j]
   answer.append(multiplication)
 print(answer)
+---------------OPTIMAL-----------
+nums = [1,2,3,4]
+n = len(nums)
+answer = [1]*n
+prefix = 1
+for i in range(0,n):
+  answer[i] = prefix
+  prefix *= nums[i]
+suffix = 1
+for j in range(n-1,-1,-1):
+  answer[j] = suffix 
+  suffix *= nums[j]
+print(answer)
+
