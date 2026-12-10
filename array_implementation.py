@@ -201,4 +201,19 @@ for j in range(n-1,-1,-1):
   answer[j] = suffix 
   suffix *= nums[j]
 print(answer)
-
+---------------FINDING PIVOT INDEX--------
+nums = [1,7,3,6,6,5]
+n = len(nums)
+for i in range(0,n):
+  left = nums[0:i]
+  right = nums[i+1:n]
+  left_sum = 0
+  right_sum = 0
+  for x in left:
+    left_sum += x
+  for x in right:
+    right_sum += x
+  if left_sum == right_sum:
+    print([i]) 
+else:
+  print(-1)
