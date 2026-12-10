@@ -176,3 +176,15 @@ for i in range(n-1):
     if count > n//2:
         print(nums[i])
         break
+-----------------PRODUCT OF ARRAY EXCEPT ITSELF---------
+nums = [1,2,3,4]
+answer =[]
+n = len(nums)
+for i in range(0,n):
+  multiplication = 1
+  for j in range(0,n):
+    if i == j:
+      continue 
+    multiplication = multiplication * nums[j]
+  answer.append(multiplication)
+print(answer)
