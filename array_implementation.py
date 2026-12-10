@@ -217,3 +217,15 @@ for i in range(0,n):
     print([i]) 
 else:
   print(-1)
+------OPTIMAL ------
+nums = [1,7,3,6,6,5]
+n = len(nums)
+total = 0 
+for i in range(n):
+  total += nums[i]
+left_sum = 0
+for i in range(0,n):
+  right_sum = total - left_sum - nums[i]
+  if right_sum == left_sum:
+    print(i)
+  left_sum += nums[i]
