@@ -1,18 +1,20 @@
 -----------BST ITERATIVE--------
-nums = [2,4,6,7,9,11,18,19]
-n= len(nums)
-def binarysearch (nums,target):
+nums = [2,4,6,8,10,12,14,16]
+def binarysearch(nums,target):
+  n = len(nums)
   low = 0
   high = n-1
-  while low < high:
+  while low <= high:
     mid = (low+high)//2
-    if nums[mid]==target:
-      print(mid)
+    if nums[mid] == target:
+      return mid
     elif nums[mid]<target:
-      low = mid+1
+      low = mid + 1
     else:
-      high = mid-1
+      high = mid - 1
   print(-1)
+print(binarysearch(nums,16))
+      
 -----------BST RECURSIVE---------
 def binarysearch(nums,low,high):
   if low > high:
